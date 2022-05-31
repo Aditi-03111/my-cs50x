@@ -4,5 +4,5 @@
 int main(void)
 {
    string a = get_string("what's your name?");
-   printf("hello %s", a);
+   printf("hello %s\n", a);
 }
