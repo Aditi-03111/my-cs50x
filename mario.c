@@ -3,9 +3,14 @@
 
 int main(void)
 {
-    int n=get_int("Height ");
+    int n;
     do
+    {
+        int n=get_int("Height ");
+    }
     
+
+
     for (int i=n; i>0 ; i--)
     {
         printf("\n");
