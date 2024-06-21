@@ -11,10 +11,7 @@ int main(void)
         {
             printf("#");
         }
-        for (int k=n; k>n-i; k++)
-        {
-            printf(" ");
-        }
+       
      }
 
 
