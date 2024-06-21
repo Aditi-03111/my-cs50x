@@ -6,13 +6,12 @@ int main(void)
     int n=get_int("Height ");
     for (int i=n; i>0 ; i--)
     {
-        printf(" ");
+        printf("\n");
         for (int j=i;j>0;j--)
         {
             printf("#");
-            
-
         }
+    for (int k=)
 
      }
 
