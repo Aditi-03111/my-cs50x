@@ -10,12 +10,14 @@ int main(void)
         printf("\n");
         for (int j=0; j<i+1;j++)
         {
-            printf("#");
+            printf(" ");
+        }
         for (int k=0; k<n-i; k++)
         {
-            printf("+");
+            printf("#");
         }
-        }
+    printf("\n");
+     }
 
-    }
+
 }
