@@ -4,9 +4,15 @@
 int main(void)
 {
     int n=get_int("Height ");
-    for (int i=n; i>n+1 ; i++)
+    for (int i=n; i>0 ; i--)
     {
-        
+        printf(" ");
+        for (int j=i;j>0;j--)
+        {
+            printf("#");
+            
+
+        }
 
      }
 
