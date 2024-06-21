@@ -6,6 +6,6 @@ int main(void)
 {
     for (int i=0; i<n ; i++)
     {
-        print(((" "* (i+1)),("#"*(n-1))));
+        printf(((" "* (i+1)),("#"*(n-1))));
     }
 }
