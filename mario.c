@@ -12,7 +12,7 @@ int main(void)
     for (int i=n; i>0 ; i--)
     {
         printf("\n");
-        for (int j=i;j>0;j--)
+        for (int j=i;j>1;j--)
         {
             printf(" ");
         }
