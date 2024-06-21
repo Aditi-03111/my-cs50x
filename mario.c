@@ -11,9 +11,9 @@ int main(void)
         for (int j=0; j<i+1;j++)
         {
             printf("#");
-        for (int k=0; k<n-i,k++)
+        for (int k=0; k<n-i; k++)
         {
-            print("+")
+            printf("+");
         }
         }
 
