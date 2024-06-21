@@ -11,9 +11,13 @@ int main(void)
         {
             printf("#");
         }
-    for (int k=)
-
+        for (int k=n-i;k>0;k--)
+        {
+            printf("+");
+        }
      }
+
+}
 
 
 }
