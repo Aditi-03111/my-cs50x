@@ -8,9 +8,7 @@ int main(void)
     {
         int n=get_int("Height ");
     }
-    
-
-
+    while n<1;
     for (int i=n; i>0 ; i--)
     {
         printf("\n");
