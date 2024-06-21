@@ -9,11 +9,11 @@ int main(void)
         printf("\n");
         for (int j=i;j>0;j--)
         {
-            printf("#");
+            printf(" ");
         }
-        for (int k=n-i;k>0;k--)
+        for (int k=n-i+1;k>0;k--)
         {
-            printf("+");
+            printf("#");
         }
     }
 }
