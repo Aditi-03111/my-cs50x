@@ -24,5 +24,3 @@ int c1(int n)
     return a;
     }
 }
-
-
