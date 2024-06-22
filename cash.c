@@ -9,7 +9,7 @@ int main(void)
     {
         n = get_int("cash owed: ");
 
-        printf("ok","%i", c1(n) );
+        printf("%i\n", c1(n) );
     }
     while (n < 0);
 
