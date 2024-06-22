@@ -23,4 +23,3 @@ int c1(int n)
         a++;
     return a;
     }
-}
