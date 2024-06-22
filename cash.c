@@ -10,7 +10,7 @@ int c1(int n);
         n = get_int("cash owed: ");
         z= int c1(n)
     }
-    while n < 0;
+    while (n < 0);
 
 int c1(n)
 {
@@ -21,7 +21,6 @@ int c1(n)
         a++
     return a
     }
-
 }
 
 }
