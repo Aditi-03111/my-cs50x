@@ -12,7 +12,7 @@ int c1(int n);
     }
     while (n < 0);
 
-int c1(n)
+int c1(int n)
 {
     int a = 0
     while (n > 25);
@@ -22,6 +22,5 @@ int c1(n)
     return a
     }
 }
-
 }
 
