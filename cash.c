@@ -16,7 +16,8 @@ int main(void)
 int c1(int n)
 {
     int a = 0;
-    while (n > 25);
+    while (n > 25)
+    ;
     {
         n = n - 25;
         a++;
