@@ -8,7 +8,7 @@ int c1(int n);
     do
     {
         n = get_int("cash owed: ");
-        z= int c1(n)
+        printf("ok", c1(n))
     }
     while (n < 0);
 
