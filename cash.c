@@ -18,7 +18,7 @@ int c1(int n)
     int a = 0;
     if n > 25 ;
     {
-      for (int n >26)
+      for (int n >26; n= n-25 )
     return a;
     }
 }
