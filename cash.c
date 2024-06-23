@@ -32,6 +32,11 @@ int c1(int n)
         n=n-5;
         a=a+1;
       }
+      while (n>0 && n<5)
+      {
+        n=n-1;
+        a=a+1;
+      }
     return a;
     }
 }
