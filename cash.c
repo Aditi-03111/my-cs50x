@@ -19,7 +19,7 @@ int c1(int n)
     if (n > 25)
     ;
     {
-      for (int n >26; n= n-25)
+      for ( n > 26; n= n-25)
       a++
     return a;
     }
