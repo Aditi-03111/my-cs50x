@@ -7,7 +7,7 @@ int main(void)
     int n;
     do
     {
-        n = get_int("cash owed: ");
+        int n = get_int("cash owed: ");
 
         printf("%i\n", c1(n) );
     }
