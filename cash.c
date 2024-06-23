@@ -19,8 +19,11 @@ int c1(int n)
     if (n > 25)
     ;
     {
-      for ( n > 26; n= n-25)
-      a++
+      while ( n > 24 )
+      {
+        n=n-25;
+        a=a+1;
+      }
     return a;
     }
 }
