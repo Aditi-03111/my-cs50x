@@ -22,7 +22,12 @@ int c1(int n)
         n=n-25;
         a=a+1;
       }
-      while (n>0 && n<25)
+      while (n>9 && n<25)
+      {
+        n=n-10;
+        a=a+1;
+      }
+      while (n>4 && n<)
     return a;
     }
 }
