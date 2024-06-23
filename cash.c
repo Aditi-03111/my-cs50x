@@ -27,7 +27,11 @@ int c1(int n)
         n=n-10;
         a=a+1;
       }
-      while (n>4 && n<)
+      while (n>4 && n<10)
+      {
+        n=n-5;
+        a=a+1;
+      }
     return a;
     }
 }
