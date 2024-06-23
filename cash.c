@@ -16,14 +16,13 @@ int main(void)
 int c1(int n)
 {
     int a = 0;
-    if (n > 25)
-    ;
     {
       while ( n > 24 )
       {
         n=n-25;
         a=a+1;
       }
+      while (n>0 && n<25)
     return a;
     }
 }
