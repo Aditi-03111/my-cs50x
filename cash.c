@@ -19,23 +19,23 @@ int c1(int n)
     {
       while ( n > 24 )
       {
-        n=n-25;
-        a=a+1;
+        n = n - 25;
+        a = a + 1;
       }
-      while (n>9 && n<25)
+      while (n > 9 && n < 25)
       {
-        n=n-10;
-        a=a+1;
+        n = n - 10;
+        a = a + 1;
       }
       while (n>4 && n<10)
       {
-        n=n-5;
-        a=a+1;
+        n = n - 5;
+        a = a + 1;
       }
-      while (n>0 && n<5)
+      while (n > 0 && n < 5)
       {
-        n=n-1;
-        a=a+1;
+        n = n - 1;
+        a = a + 1;
       }
     return a;
     }
