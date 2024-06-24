@@ -1,11 +1,25 @@
 #include <cs50.h>
 #include <stdio.h>
+#include <string.h>
 
 int main(void)
 {
-    string one="AEILNORSTUaeilnorstu";
-    for (i in one;)
+    int a = 0;
+    string r="AEILNORSTUaeilnorstu";
+    string s=get_string("enter s");
+    int i;
+    for (i=0; i==strlen(r); i++)
     {
-        print("%s",i);
+        int j;
+        for (j=0; j==strlen(s); j++)
+        {
+            if (r[i]==s[j])
+            {
+                a=a+1;
+            }
+        }
+printf("%i",a);
+
     }
+
 }
