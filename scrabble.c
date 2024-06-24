@@ -3,5 +3,9 @@
 
 int main(void)
 {
-    one[]={'AEILNORSTU}
+    one[]={'AEILNORSTUaeilnorstu'}
+    for (i = 0 ; s=one[i] ; i++)
+    {
+        print("%s",s)
+    }
 }
