@@ -3,9 +3,9 @@
 
 int main(void)
 {
-    string one[]={"AEILNORSTUaeilnorstu"};
-    for (i = 0 ; s=one[i] ; i++)
+    string one="AEILNORSTUaeilnorstu";
+    for (i in one;)
     {
-        print("%s",s);
+        print("%s",i);
     }
 }
