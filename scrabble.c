@@ -4,16 +4,7 @@
 
 int main(void)
 {
-    int z = 0;
-    string a="AEILTUaeilnorstu";
-    string b="DGdg";
-    string c="BCMPbcmpb";
-    string d="FHVWYfhvwy";
-    string e="kK";
-    string f="JXjx";
-    string g="QZqz";
-    char array[7][21]={"AEILTUaeilnorstu","DGdg","BCMPbcmpb"}
-
+    char array[7][21]={"AEILTUaeilnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","kK","JXjx","QZqz"}
     string s=get_string("enter s=");
     int i;
     for (i=0; i<strlen(a); i++)
