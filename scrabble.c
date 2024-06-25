@@ -18,7 +18,7 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    char s[] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
+    char arry[7][20] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
     int i;
     for(i=0 ; i < 7 ; i++)
     {
@@ -28,7 +28,7 @@ int count(string p)
             int k;
             for (k=0; k<strlen(p);k++)
             {
-                if (s[i][j]==p[k])
+                if (arry[i][j]==p[k])
                 {
                     a=a+1;
     return a;
