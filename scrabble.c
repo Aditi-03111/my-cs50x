@@ -19,7 +19,7 @@ int main(void)
             }
             else
             {
-                a=a+0
+                continue
             }
         }
     printf("%i",a);
