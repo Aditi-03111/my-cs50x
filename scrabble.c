@@ -23,10 +23,10 @@ int count(string p)
     for(i=0 ; i < 7 ; i++)
     {
         int j;
-        for (j=0; j<strlen(arry[i]);j++)
+        for (j=0; j<strlen((arry[i]));j++)
         {
             int k;
-            for (k=0; k<strlen(arry[i][j]);k++)
+            for (k=0; k<strlen((arry[i][j]));k++)
             {
                 if (arry[i][j]==p[k])
                 {
