@@ -8,6 +8,7 @@ int main(void)
 }
 int count()
 {
-    string a = get_string
+    string a = get_string("Player 1 ")
+    string b = get_string("Player 2 ")
 }
     i
