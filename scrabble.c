@@ -9,12 +9,15 @@ int main(void)
 }
 string count(string s)
 {
-    string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"}
+    string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
+    int i;
     for(i=0 ; i < 7 ; i++)
     {
+        int j;
         for (j=0; j<strlen(i);j++)
         {
-            printf("%s",j);
+            int k;
+            for
         }
     }
 }
