@@ -9,6 +9,6 @@ int main(void)
 }
 int count(n)
 {
-    string s+
+    string s = 
 }
     i
