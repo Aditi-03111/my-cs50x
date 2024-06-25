@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <string.h>
-count()
+int count();
 int main(void)
 {
     string a = get_string("Player 1 ");
@@ -15,7 +15,7 @@ int main(void)
         printf("player 2 wins");
     }
 }
-string count(string p)
+int count(string p)
 {
     int a = 0;
     string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
