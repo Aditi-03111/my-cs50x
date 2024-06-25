@@ -20,7 +20,7 @@ int count(string p)
     int a = 0;
     string arry[7][20] = {{"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"}};
     int i;
-    for(i=0 ; i < 7 ; i++)
+    for(i=0 ; i < strlen(arry) ; i++)
     {
         int j;
         for (j=0; j<strlen(i);j++)
