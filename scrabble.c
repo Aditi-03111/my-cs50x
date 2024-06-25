@@ -17,6 +17,10 @@ int main(void)
             {
                 a=a+1;
             }
+            else
+            {
+                a=a+0
+            }
         }
     printf("%i",a);
 
