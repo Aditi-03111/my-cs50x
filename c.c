@@ -3,6 +3,6 @@
 #include <string.h>
  int main(void)
  {
-    string s="huhjj"
-    printf(strlen(s))
+    string s="huhjj";
+    printf("%lu",strlen(s));
  }
