@@ -20,13 +20,13 @@ int count(string p)
     int a = 0;
     string arry[7][20] = {{"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"}};
     int i;
-    for(i=0 ; i < strlen(arry) ; i++)
+    for(i=0 ; i < 7 ; i++)
     {
         int j;
-        for (j=0; j<strlen(i);j++)
+        for (j=0; j<strlen(arry[i]);j++)
         {
             int k;
-            for (k=0; k<strlen(p);k++)
+            for (k=0; k<strlen(arry[i][j]);k++)
             {
                 if (arry[i][j]==p[k])
                 {
