@@ -9,7 +9,9 @@ int main(void)
     string b="DGdg";
     string c="BCMPbcmpb";
     string d="FHVWYfhvwy";
-    string e=" "
+    string e="kK";
+    string f="JXjx";
+    string g
 
     string s=get_string("enter s=");
     int i;
