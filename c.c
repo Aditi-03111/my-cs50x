@@ -3,5 +3,6 @@
 #include <string.h>
  int main(void)
  {
-    string s="
+    string s="huhjj"
+    printf(strlen(s))
  }
