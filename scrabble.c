@@ -22,6 +22,6 @@ int main(void)
                 continue;
             }
         }
-    printf("%i",a);
     }
+printf("%i",a);
 }
