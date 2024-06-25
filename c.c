@@ -3,7 +3,7 @@
 #include <string.h>
  int main(void)
  {
-    char arry[2][10] = {"hello","world"};
+    char a = {};
     int i;
     for (i=0;i<2;i++)
     {
