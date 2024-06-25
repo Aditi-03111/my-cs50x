@@ -10,5 +10,8 @@ int main(void)
 int count(string s)
 {
     int i;
-    for (i=0;i<strlen(s);i++)
+    for (i=0;i < strlen(s); i++)
+    {
+        
+    }
 }
