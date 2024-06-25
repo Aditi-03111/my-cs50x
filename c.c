@@ -4,5 +4,9 @@
  int main(void)
  {
     string s="huhjj";
-    printf("%lu",strlen(s));
+    int i;
+    for (i=0;i<strlen(s);i++)
+    {
+        printf("1");
+    }
  }
