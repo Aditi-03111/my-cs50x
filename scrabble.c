@@ -1,4 +1,4 @@
-#include <cs50.h>
+#include <conio.h>
 #include <stdio.h>
 #include <string.h>
 int count(string p);
