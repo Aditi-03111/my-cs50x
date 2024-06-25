@@ -6,6 +6,7 @@ int main(void)
 {
     char array[7][21]={"AEILTUaeilnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","kK","JXjx","QZqz"}
     string s=get_string("enter s=");
+    int count(s)
     int i;
     for (i=0; i<strlen(a); i++)
     {
