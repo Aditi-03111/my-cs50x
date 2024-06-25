@@ -6,6 +6,14 @@ int main(void)
 {
     string a = get_string("Player 1 ");
     string b = get_string("Player 2 ");
+    if ( count(a) > count(b) )
+    {
+        printf("player 1 wins");
+    }
+    else
+    {
+        printf("player 2 wins");
+    }
 }
 string count(string p)
 {
@@ -23,7 +31,7 @@ string count(string p)
                 if (s[i][j]==p[k])
                 {
                     a=a+1;
-    printf
+    return a;
                 }
             }
         }
