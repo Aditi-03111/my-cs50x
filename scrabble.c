@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <string.h>
-int count();
+int count(string p);
 int main(void)
 {
     string a = get_string("Player 1 ");
