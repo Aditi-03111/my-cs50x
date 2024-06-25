@@ -7,8 +7,8 @@ int main(void)
     string a = get_string("Player 1 ");
     string b = get_string("Player 2 ");
 }
-int count(n)
+string count(s)
 {
-    string s[][] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy"}
+    string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"}
 }
 
