@@ -18,7 +18,7 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    string arry[7][20] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
+    string arry[7][20] = {"AEILNORSTU","aeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
     int i;
     for(i=0 ; i < 7 ; i++)
     {
