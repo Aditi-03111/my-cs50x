@@ -12,7 +12,10 @@ string count(s)
     string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"}
     for(i=0 ; i < 7 ; i++)
     {
-        for ()
+        for (j=0; j<strlen(i);j++)
+        {
+            printf("%s",j);
+        }
     }
 }
 
