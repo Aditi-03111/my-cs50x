@@ -4,6 +4,10 @@
 
 int main(void)
 {
-}
 
+}
+int count()
+{
+    string a = get_string
+}
     i
