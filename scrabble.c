@@ -12,7 +12,7 @@ string count(s)
     string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"}
     for(i=0 ; i < 7 ; i++)
     {
-        for j
+        for ()
     }
 }
 
