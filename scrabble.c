@@ -11,7 +11,7 @@ int main(void)
     string d="FHVWYfhvwy";
     string e="kK";
     string f="JXjx";
-    string g
+    char array[]
 
     string s=get_string("enter s=");
     int i;
