@@ -7,6 +7,6 @@
     int i;
     for (i=0;i<strlen(s);i++)
     {
-        printf(s[i]);
+        printf("%c",s[i]);
     }
  }
