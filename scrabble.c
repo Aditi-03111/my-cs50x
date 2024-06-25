@@ -5,13 +5,14 @@
 int main(void)
 {
     int z = 0;
-    string a="AEILNORSTUaeilnorstu";
+    string a="AEILTUaeilnorstu";
     string b="DGdg";
     string c="BCMPbcmpb";
     string d="FHVWYfhvwy";
     string e="kK";
     string f="JXjx";
-    char array[]
+    string g="QZqz";
+    char array[7][21]={"AEILTUaeilnorstu","DGdg","BCMPbcmpb"}
 
     string s=get_string("enter s=");
     int i;
