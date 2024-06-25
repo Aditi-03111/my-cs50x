@@ -18,7 +18,7 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    string s[7][21] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
+    char s[][] = {"AEILNORSTUaeiolnorstu","DGdg","BCMPbcmpb","FHVWYfhvwy","Kk","JXjx","QZqz"};
     int i;
     for(i=0 ; i < 7 ; i++)
     {
