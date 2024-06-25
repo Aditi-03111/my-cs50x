@@ -4,18 +4,23 @@
 
 int main(void)
 {
-    int a = 0;
-    string r="AEILNORSTUaeilnorstu";
+    int z = 0;
+    string a="AEILNORSTUaeilnorstu";
+    string b="DGdg";
+    string c="BCMPbcmpb";
+    string d="FHVWYfhvwy";
+    string e=" "
+
     string s=get_string("enter s=");
     int i;
-    for (i=0; i<strlen(r); i++)
+    for (i=0; i<strlen(a); i++)
     {
         int j;
         for (j=0; j<strlen(s); j++)
         {
             if (r[i]==s[j])
             {
-                a=a+1;
+                z=z+1;
             }
             else
             {
@@ -23,5 +28,5 @@ int main(void)
             }
         }
     }
-printf("%i",a);
+printf("%i",z);
 }
