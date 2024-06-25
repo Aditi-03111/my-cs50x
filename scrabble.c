@@ -19,11 +19,9 @@ int main(void)
             }
             else
             {
-                continue
+                continue;
             }
         }
     printf("%i",a);
-
     }
-
 }
