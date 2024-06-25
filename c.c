@@ -3,10 +3,10 @@
 #include <string.h>
  int main(void)
  {
-    char arry[2] = {"hello","world"};
+    char arry[2][10] = {"hello","world"};
     int i;
-    for (i=0;i<strlen(s);i++)
+    for (i=0;i<2;i++)
     {
-        printf("%c",s[i]);
+        printf("%s",arry[i]);
     }
  }
