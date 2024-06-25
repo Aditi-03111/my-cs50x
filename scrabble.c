@@ -6,7 +6,7 @@ int main(void)
 {
     int a = 0;
     string r="AEILNORSTUaeilnorstu";
-    string s=get_string("enter s");
+    string s=get_string("enter s=");
     int i;
     for (i=0; i<strlen(r); i++)
     {
