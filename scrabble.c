@@ -18,7 +18,7 @@ int main(void)
                 a=a+1;
             }
         }
-printf("%i",a);
+    printf("%i",a);
 
     }
 
