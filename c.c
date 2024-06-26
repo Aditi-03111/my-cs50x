@@ -2,10 +2,6 @@
 #include <stdio.h>
 #include <string.h>
 
-
-    }
-}
-
 int main(void)
 {
     string s[]={"HELLO","world"};
@@ -18,7 +14,10 @@ int main(void)
             int k;
             for (k=0,k<strlen(s[i][j]),k++)
             {
-                printf("done");
+                if (s[i]==0 && k=="o")
+                {
+                    printf("g");
+                }
             }
         }
     }
