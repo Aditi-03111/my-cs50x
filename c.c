@@ -11,7 +11,11 @@ int main(void)
         int j;
         for (j=0;j < strlen(s[i]);j++)
         {
-            printf("done");
+            int k;
+            for (k=0,k<strlen(s[i][j]),k++)
+            {
+                printf("d");
+            }
         }
     }
 }
