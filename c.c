@@ -12,7 +12,7 @@ int main(void)
         for (j=0;j < strlen(s[i]);j++)
         {
             int k;
-            for (k=0,k<strlen(s[i][j]),k++)
+            for (k=0,k<strlen(i[j]),k++)
             {
                 printf("d");
             }
