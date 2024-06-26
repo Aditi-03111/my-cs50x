@@ -4,10 +4,15 @@
 
 int main(void)
 {
-    string s={"HELLO","world"};
-    for (i=0;i<2,i++)
+    string s[]={"HELLO","world"};
+    int i;
+    for (i=0; i < 2 ,i++)
     {
-        for (j=0)
+        int j;
+        for (j=0;j < strlen(i);j++)
+        {
+            printf(j);
+        }
     }
 }
 
