@@ -30,9 +30,10 @@ int count(string p)
             {
                 if (i==0 && k==j)
                 {
-                    printf("g");
+                    a=a+1;
                 }
             }
+       return a;
         }
 
     }
