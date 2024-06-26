@@ -23,7 +23,6 @@ int count(string p)
     for(i=0 ; i < 7 ; i++)
     {
         string j;
-        string[20]=arry[i];
         for (j=0; j<strlen(w);j++)
         {
             string k;
