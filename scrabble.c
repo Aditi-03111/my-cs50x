@@ -18,14 +18,14 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    string arry[] = {{"AEILNORSTU","DG","BCMP","FHVWY","K","JX","QZ"}};
+    string arry[] = {"AEILNORSTU","DG","BCMP","FHVWY","K","JX","QZ"};
     int i;
     for(i=0 ; i < 7 ; i++)
     {
-        string j;
+        int j;
         for (j=0; j<strlen(arry[i]);j++)
         {
-            string k;
+            int k;
             for (k=0; k<strlen(arry[i][j]);k++)
             {
                 if (arry[i][j]==p[k])
