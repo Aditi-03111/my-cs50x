@@ -18,12 +18,13 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    string arry[7][20] = {"AEILNORSTU","DG","BCMP","FHVWY","K","JX","QZ"};
+    string arry[7][20] = {{"AEILNORSTU","DG","BCMP","FHVWY","K","JX","QZ"}};
     int i;
     for(i=0 ; i < 7 ; i++)
     {
         string j;
-        for (j=0; j<strlen(arry[i]);j++)
+        string[20]=arry[i];
+        for (j=0; j<strlen(w);j++)
         {
             string k;
             for (k=0; k<strlen(arry[i][j]);k++)
