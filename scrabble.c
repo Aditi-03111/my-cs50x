@@ -26,7 +26,10 @@ int count(string p)
         for (j=0; j<strlen(arry[i]);j++)
         {
             int k;
-            for (k=0; k<strlen(arry[i][j]);k++)
+            for (k=0; k<strlen(p);k++)
+            {
+                if
+            }
         }
     }
 }
