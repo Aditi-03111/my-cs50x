@@ -23,7 +23,7 @@ int count(string p)
     for(i=0 ; i < 7 ; i++)
     {
         string j;
-        for (j=0; j<strlen(arry[(int)i]);j++)
+        for (j=0; j<strlen(arry[i]);j++)
         {
             string k;
             for (k=0; k<strlen(arry[i][j]);k++)
