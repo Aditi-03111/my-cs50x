@@ -11,8 +11,9 @@ int main(void)
         int j;
         for (j=0;j < strlen(s[i]);j++)
         {
+            string w = s[i];
             int k;
-            for (k=0,k<strlen(i[j]),k++)
+            for (k=0,k<strlen(w[j]),k++)
             {
                 printf("d");
             }
