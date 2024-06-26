@@ -27,13 +27,6 @@ int count(string p)
         {
             int k;
             for (k=0; k<strlen(arry[i][j]);k++)
-            {
-                if (arry[i][j]==p[k])
-                {
-                    a=a+1;
-    return a;
-                }
-            }
         }
     }
 }
