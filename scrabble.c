@@ -28,9 +28,13 @@ int count(string p)
             int k;
             for (k=0; k<strlen(p);k++)
             {
-                if
+                if (i==0 && k==j)
+                {
+                    printf("g");
+                }
             }
         }
+
     }
 }
 
