@@ -4,5 +4,5 @@
 
 int main(void)
 {
-    printf("%c",'a'-'b');
+    printf("%i",'a'-'b');
 }
