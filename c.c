@@ -4,5 +4,10 @@
 
 int main(void)
 {
+    string s={"HELLO","world"};
+    for (i=0;i<2,i++)
+    {
+        for (j=0)
+    }
 }
 
