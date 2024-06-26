@@ -8,8 +8,12 @@ int main(void)
     int i;
     for (i=0; i < 2 ;i++)
     {
-        for 
-    }
+        int j;
+        for (j=0;j<strlen(i),j++)
+        {
+            printf("done");
+        }
     }
 }
+
 
