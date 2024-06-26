@@ -9,7 +9,7 @@ int main(void)
     for (i=0; i < 2 ;i++)
     {
         int j;
-        for (j=0;j<strlen(s[i]),j++)
+        for (j=0;j < strlen(s[i]),j++)
         {
             printf("done");
         }
