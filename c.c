@@ -11,14 +11,11 @@ int main(void)
         int j;
         for (j=0;j < strlen(s[i]);j++)
         {
-            int k;
-            for (k=0,k<strlen(s[i][j]),k++)
-            {
-                if (s[i]==0 && k=="o")
+            if (s[i]==0 && j=="o")
                 {
                     printf("g");
                 }
-            }
+        }
         }
     }
 }
