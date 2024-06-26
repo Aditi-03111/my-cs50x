@@ -22,11 +22,11 @@ int count(string p)
     int i;
     for(i=0 ; i < 7 ; i++)
     {
-        str j;
-        for (j=0; j<strlen((arry[i]));j++)
+        string j;
+        for (j=0; j<strlen(arry[i]);j++)
         {
-            int k;
-            for (k=0; k<strlen((arry[i][int j]));k++)
+            string k;
+            for (k=0; k<strlen(arry[i][j]);k++)
             {
                 if (arry[i][j]==p[k])
                 {
