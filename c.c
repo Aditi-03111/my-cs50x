@@ -12,7 +12,7 @@ int main(void)
         int j;
         for (j=0;j < strlen(s[i]);j++)
         {
-            if (s[i]==0 && j=="o")
+            if (i==0 && s[i]=="o")
                 {
                     printf("g");
                 }
