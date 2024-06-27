@@ -5,13 +5,27 @@
 int main(void)
 {
     string x = get_string("Player 1 ");
-    string y = get_string("Player 2 ");
-    if ( count(x) > count(y) )
+    int a = 0;
+    string arry[] = {"AEILNORSTU","DG","BCMP","FHVWY","K","JX","QZ"};
+    int i;
+    for(i=0 ; i < 7 ; i++)
     {
-        printf("player 1 wins");
-    }
-    else
-    {
-        printf("player 2 wins");
+        int j;
+        for (j=0; j<strlen(arry[i]);j++)
+        {
+            int k;
+            for (k=0; k<strlen(x);k++)
+            {
+                if (i==0)
+                {
+                    a=a+1;
+                }
+                else
+                {
+                    a=a+0;
+                }
+            }
+        }
+
     }
 }
