@@ -12,13 +12,13 @@ int main(void)
     {
         printf("player 1 wins");
     }
+    else if ( count((x)) < count((y)) )
+    {
+        printf("player 2 wins");
+    }
     else if (count(x)== count(y))
     {
         printf("Tie!");
-    }
-    else
-    {
-        printf("player 2 wins");
     }
 }
 int count(string p)
