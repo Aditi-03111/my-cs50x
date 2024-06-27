@@ -6,7 +6,8 @@ int main(void)
 {
     string x = get_string("Player 1 ");
     string y = get_string("Player 2 ");
-    if ( count(x) > count(y) )
+
+    if ( count(toupper(x)) > count(toupper(y)) )
     {
         printf("player 1 wins");
     }
