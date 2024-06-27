@@ -4,6 +4,8 @@
 
 int main(void)
 {
-    printf("ok","bye");
+    string s="hello";
+    string y="lol";
+    printf("%s",s+y);
 }
 
