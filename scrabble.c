@@ -32,6 +32,10 @@ int count(string p)
                 {
                     a=a+1;
                 }
+                else
+                {
+                    a=a+0;
+                }
             }
        return a;
         }
