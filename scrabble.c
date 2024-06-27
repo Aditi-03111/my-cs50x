@@ -16,7 +16,7 @@ int main(void)
     {
         printf("player 2 wins");
     }
-    else if (count(x)==count(y))
+    else if (count(x) == count(y))
     {
         printf("Tie!");
     }
@@ -24,9 +24,9 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    string s[] = {"AEILNORSTUaeilnorstu","DGdg","BCMPbcmp","FHVWYfhvwy","Kk","JXjx","QZqz"};
+    string s[] = {"AEILNORSTUaeilnorstu", "DGdg", "BCMPbcmp", "FHVWYfhvwy", "Kk", "JXjx", "QZqz"};
     int i;
-    for(i=0 ; i < 7 ; i++)
+    for (i = 0; i < 7; i++)
     {
         int j;
         for (j=0; j<strlen(s[i]);j++)
