@@ -5,8 +5,8 @@
 int count(string p);
 int main(void)
 {
-    string o = get_string("Player 1 ");
-    string p = get_string("Player 2 ");
+    string y = get_string("Player 1 ");
+    string x = get_string("Player 2 ");
 
     if ( count((x)) > count((y)) )
     {
@@ -24,7 +24,7 @@ int main(void)
 int count(string p)
 {
     int a = 0;
-    string s[] = {"AEILNORSTU","DG","BCMP","FHVWY","K","JX","QZ"};
+    string s[] = {"AEILNORSTUaeilnorstu","DGdg","BCMPbcmp","FHVWYfhvwy","Kk","JXjx","QZqz"};
     int i;
     for(i=0 ; i < 7 ; i++)
     {
@@ -75,6 +75,6 @@ int main(string x)
 {
     for (i=0;i<strlen(x);i++)
     {
-        string k = 
+        string k =
     }
 }
