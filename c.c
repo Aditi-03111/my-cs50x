@@ -4,6 +4,7 @@
 
 int main(void)
 {
+
     string s[]={"HELLO","world"};
     int i;
     for (i=0; i < 2 ;i++)
@@ -16,6 +17,6 @@ int main(void)
                     printf("g");
                 }
         }
-        }
     }
 }
+
