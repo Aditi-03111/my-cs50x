@@ -29,32 +29,32 @@ int count(string p)
     for (i = 0; i < 7; i++)
     {
         int j;
-        for (j=0; j<strlen(s[i]);j++)
+        for (j = 0; j < strlen(s[i]); j++)
         {
             int k;
-            for (k=0; k<strlen(p);k++)
+            for (k = 0; k < strlen(p); k++)
             {
-                if (i==0 && p[k]==s[i][j])
+                if (i == 0 && p[k] == s[i][j])
                 {
-                    a=a+1;
+                    a = a + 1;
                 }
-                else if (i==1 && p[k]==s[i][j])
+                else if (i == 1 && p[k] == s[i][j])
                 {
-                    a=a+2;
+                    a = a + 2;
                 }
-                else if (i==2 && p[k]==s[i][j])
+                else if (i == 2 && p[k]  ==s[i][j])
                 {
-                    a=a+3;
+                    a = a + 3;
                 }
-                else if (i==3 && p[k]==s[i][j])
+                else if (i == 3 && p[k] == s[i][j])
                 {
-                    a=a+4;
+                    a = a + 4;
                 }
-                else if (i==4 && p[k]==s[i][j])
+                else if (i == 4 && p[k] == s[i][j])
                 {
-                    a=a+5;
+                    a = a + 5;
                 }
-                else if (i==5 && p[k]==s[i][j])
+                else if (i == 5 && p[k]==s[i][j])
                 {
                     a=a+8;
                 }
