@@ -37,7 +37,6 @@ int count(string p)
                     a=a+0;
                 }
             }
-    return a;
         }
 
     }
