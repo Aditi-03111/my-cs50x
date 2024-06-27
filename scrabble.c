@@ -42,7 +42,7 @@ int count(string p)
                 {
                     a = a + 2;
                 }
-                else if (i == 2 && p[k]  ==s[i][j])
+                else if (i == 2 && p[k] == s[i][j])
                 {
                     a = a + 3;
                 }
@@ -54,21 +54,20 @@ int count(string p)
                 {
                     a = a + 5;
                 }
-                else if (i == 5 && p[k]==s[i][j])
+                else if (i == 5 && p[k] == s[i][j])
                 {
-                    a=a+8;
+                    a = a + 8;
                 }
-                else if (i==6 && p[k]==s[i][j])
+                else if (i == 6 && p[k] == s[i][j])
                 {
-                    a=a+10;
+                    a = a + 10;
                 }
                 else
                 {
-                    a=a+0;
+                    a = a + 0;
                 }
             }
         }
     }
 return a;
 }
-
