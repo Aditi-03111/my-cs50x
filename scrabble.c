@@ -6,7 +6,7 @@ int count(string p);
 int main(void)
 {
     string y = get_string("Player 1 ");
-    string x = get_string("Player 2 ");
+    string y = get_string("Player 2 ");
 
     if ( count((x)) > count((y)) )
     {
