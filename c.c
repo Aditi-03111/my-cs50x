@@ -16,7 +16,7 @@ int main(void)
             int k;
             for (k=0; k<strlen(x);k++)
             {
-                if (i==0)
+                if (k==j && i==0)
                 {
                     a=a+1;
                 }
