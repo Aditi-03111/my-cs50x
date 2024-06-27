@@ -69,5 +69,5 @@ int count(string p)
             }
         }
     }
-return a;
+    return a;
 }
