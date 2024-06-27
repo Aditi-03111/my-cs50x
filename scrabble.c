@@ -16,7 +16,7 @@ int main(void)
     {
         printf("player 2 wins");
     }
-    else if (count(x)== count(y))
+    else if (count(x)==count(y))
     {
         printf("Tie!");
     }
