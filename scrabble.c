@@ -7,7 +7,7 @@ int main(void)
 {
     string o = get_string("Player 1 ");
     string p = get_string("Player 2 ");
-    
+    for
 
     if ( count((x)) > count((y)) )
     {
