@@ -19,7 +19,7 @@ int main(void)
             {
                 if (i==0 && k==j)
                 {
-                    a=a+1;
+                    a=a+1
                 }
                 else if (i==1 && k==j)
                 {
