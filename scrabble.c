@@ -71,10 +71,4 @@ int count(string p)
     }
 return a;
 }
-int main(string x)
-{
-    for (i=0;i<strlen(x);i++)
-    {
-        string k =
-    }
-}
+
