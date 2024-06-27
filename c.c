@@ -4,19 +4,14 @@
 
 int main(void)
 {
-
-    string s[]={"HELLO","world"};
-    int i;
-    for (i=0; i < 2 ;i++)
+    string x = get_string("Player 1 ");
+    string y = get_string("Player 2 ");
+    if ( count(x) > count(y) )
     {
-        int j;
-        for (j=0;j < strlen(s[i]);j++)
-        {
-            if (i==0 && s[i][j]=='H')
-                {
-                    printf("g");
-                }
-        }
+        printf("player 1 wins");
+    }
+    else
+    {
+        printf("player 2 wins");
     }
 }
-
