@@ -4,7 +4,7 @@
 
 int main(void)
 {
-    
+    string p=get_string("enter s ");
     int a = 0;
     string s[] = {"AEILNORSTUaeilnorstu","DGdg","BCMPbcmp","FHVWYfhvwy","Kk","JXjx","QZqz"};
     int i;
@@ -51,7 +51,7 @@ int main(void)
             }
         }
     }
-return a;
+printf("%i",a) ;
 }
 
 
