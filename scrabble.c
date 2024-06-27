@@ -32,33 +32,33 @@ int count(string p)
                 {
                     a=a+1;
                 }
-                else if
-                {
-                    a=a+0;
-                }
                 else if (i==1 && k==j)
                 {
-                    a=a+2
+                    a=a+2;
                 }
                 else if (i==2 && k==j)
                 {
-                    a=a+3
+                    a=a+3;
                 }
                 else if (i==3 && k==j)
                 {
-                    a=a+4
+                    a=a+4;
                 }
                 else if (i==4 && k==j)
                 {
-                    a=a+5
+                    a=a+5;
                 }
                 else if (i==5 && k==j)
                 {
-                    a=a+8
+                    a=a+8;
                 }
                 else if (i==6 && k==j)
                 {
-                    a=a+10
+                    a=a+10;
+                }
+                else
+                {
+                    a=a+0;
                 }
             }
         }
