@@ -6,6 +6,8 @@ int main(void)
 {
     string s="hello";
     string y="lol";
-    printf("%s",s+y);
+    string o=s+y;
+    printf("%s",o);
+
 }
 
