@@ -75,6 +75,6 @@ int main(string x)
 {
     for (i=0;i<strlen(x);i++)
     {
-        string k =
+        string k = 
     }
 }
