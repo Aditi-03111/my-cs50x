@@ -28,7 +28,7 @@ int count(string p)
             int k;
             for (k=0; k<strlen(p);k++)
             {
-                if (i==0)
+                if (i==0 && k==j)
                 {
                     a=a+1;
                 }
@@ -39,6 +39,7 @@ int count(string p)
             }
         }
 
+    return a;
     }
 }
 
