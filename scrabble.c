@@ -7,7 +7,6 @@ int main(void)
 {
     string o = get_string("Player 1 ");
     string p = get_string("Player 2 ");
-    for
 
     if ( count((x)) > count((y)) )
     {
@@ -71,4 +70,11 @@ int count(string p)
         }
     }
 return a;
+}
+int main(string x)
+{
+    for (i=0;i<strlen(x);i++)
+    {
+        string k =
+    }
 }
