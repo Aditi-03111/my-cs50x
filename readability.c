@@ -25,13 +25,13 @@ int count_words(string text)
 {
 
 }
-Finally, write a function to count sentences. You can consider any sequence of characters that ends with a . or a ! or a ? to be a sentence.
+//Finally, write a function to count sentences. You can consider any sequence of characters that ends with a . or a ! or a ? to be a sentence.
 
 int count_sentences(string text)
 {
 
 }
-You can integrate count_sentences into your program as follows:
+//You can integrate count_sentences into your program as follows:
 
 #include <ctype.h>
 #include <cs50.h>
