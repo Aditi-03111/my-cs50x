@@ -49,12 +49,16 @@ return b;
 }
 int count_letters(string text)
 {
-    c = c + 1;
+    int d = 0;
+    int c = 0;
     int i = 0;
     int j = 0;
     for (i = 0 ; i < strlen(text); i++)
     {
         for (j = 0; j < i; j++)
+        {
+            c = c + 1;
+        }
 
     }
 
