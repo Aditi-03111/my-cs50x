@@ -25,12 +25,13 @@ int count_letters(string text);
 
 int count_words(string text);
 
-int count_sentences(string text);
+int count_sentences(string text)
 {
     int a = 0;
+    int i;
     for (i = 0 ; i < strlen(text); i++)
     {
-        if (s[i] == '.' || s[i] == '!' || s[i] == '?')
+        if (text[i] == '.' || text[i] == '!' || text[i] == '?')
         {
             a = a + 1;
         }
