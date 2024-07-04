@@ -8,6 +8,7 @@
 
 int count_sentences(string text);
 int count_words(string text);
+int count_letters(string text);
 
 int main(void)
 {
@@ -35,7 +36,7 @@ return a;
 
 int count_words(string text)
 {
-     int b = 0;
+     int b = 1;
      int i;
      for (i = 0 ; i < strlen(text); i++)
      {
@@ -45,4 +46,8 @@ int count_words(string text)
         }
      }
 return b;
+}
+int count_letters(string text)
+{
+
 }
