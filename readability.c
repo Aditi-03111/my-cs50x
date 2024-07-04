@@ -40,7 +40,7 @@ int count_words(string text)
      int i;
      for (i = 0 ; i < strlen(text); i++)
      {
-        if( s[i] == ' ')
+        if( text[i] == ' ')
         {
             b = b + 1;
         }
@@ -55,11 +55,10 @@ int count_letters(string text)
     int j = 0;
     for (i = 0 ; i < strlen(text); i++)
     {
-        for (j = 0; j < i; j++)
+        for (j = 0; j < i; j++) && ( text[j]! = ' ')
         {
             c = c + 1;
         }
-
     }
 
 }
