@@ -17,7 +17,10 @@ int main(void)
 
 
     int sentences = count_sentences(text);
+    
     printf("%i",sentences);
+    printf("%i", words);
+    printf("%i", letters);
 }
 
 int count_sentences(string text)
