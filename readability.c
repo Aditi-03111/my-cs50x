@@ -7,6 +7,7 @@
 
 
 int count_sentences(string text);
+int count_words(string text);
 
 int main(void)
 {
@@ -32,4 +33,7 @@ int count_sentences(string text)
 return a;
 }
 
-int co
+int count_words(string text)
+{
+    
+}
