@@ -13,7 +13,7 @@ int count_letters(string text);
 int main(void)
 {
 
-    string text = get_string("Text: ");
+    string text = get_string("Text:");
 
 
     int sentences = count_sentences(text);
