@@ -40,11 +40,11 @@ return a;
 
 int count_words(string text)
 {
-     int b = 1;
+     int b = 0;
      int i;
      for (i = 0 ; i < strlen(text); i++)
      {
-        if( text[i] == ' ')
+        if( text[i] != ' ')
         {
             b = b + 1;
         }
