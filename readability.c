@@ -35,5 +35,10 @@ return a;
 
 int count_words(string text)
 {
-    
+     
+     int i;
+     for (i = 0 ; i < strlen(text); i++)
+     {
+        if
+     }
 }
