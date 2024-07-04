@@ -13,7 +13,7 @@ int main(void)
 
     string text = get_string("Text: ");
 
-   
+
     int sentences = count_sentences(text);
     printf("%i",sentences);
 }
@@ -31,3 +31,5 @@ int count_sentences(string text)
     }
 return a;
 }
+
+int co
