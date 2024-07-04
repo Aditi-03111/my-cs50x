@@ -35,10 +35,14 @@ return a;
 
 int count_words(string text)
 {
-     
+     int b = 0;
      int i;
      for (i = 0 ; i < strlen(text); i++)
      {
-        if
+        if( s[i] == ' ')
+        {
+            b = b + 1;
+        }
      }
+return b;
 }
