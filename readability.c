@@ -20,17 +20,12 @@ int main(void)
     printf("%i",sentences);
 }
 
-int count_letters(string text)
-{
+int count_letters(string text);
 
-}
 
-int count_words(string text)
-{
+int count_words(string text);
 
-}
-
-int count_sentences(string text)
+int count_sentences(string text);
 {
     int a = 0;
     for (i = 0 ; i < strlen(text); i++)
