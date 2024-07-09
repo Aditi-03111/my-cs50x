@@ -13,15 +13,15 @@ int count_letters(string text);
 int main(void)
 {
 
-    string text = get_string("Text:");
+    string text = get_string("Text: ");
 
 
     int sentences = count_sentences(text);
     int words = count_words(text);
     int letters = count_letters(text);
-    printf("%i",sentences);
-    printf("%i", words);
-    printf("%i", letters);
+    printf("%i\n",sentences);
+    printf("%i\n", words);
+    printf("%i\n", letters);
 }
 
 int count_sentences(string text)
@@ -40,11 +40,11 @@ return a;
 
 int count_words(string text)
 {
-     int b = 0;
+     int b = 1;
      int i;
      for (i = 0 ; i < strlen(text); i++)
      {
-        if( text[i] != ' ')
+        if( text[i] == ' ')
         {
             b = b + 1;
         }
@@ -55,12 +55,12 @@ int count_letters(string text)
 {
     int c = 0;
     int i = 0;
-    int j = 0;
     for (i = 0 ; i < strlen(text); i++)
     {
-        for (j = 0; j < strlen(text[i]); j++ && (text[i] != ' '))
+        c = c + 1;
+        if ( text[i] == ' ' || text[i] == '.' || text[i] == ',')
         {
-            c = c + 1;
+            c = c - 1;
         }
     }
 return c;
