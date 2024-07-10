@@ -21,9 +21,8 @@ int main(void)
     int letters = count_letters(text);
     float l = (letters/words)*100;
     printf("%f",l);
-
-
-
+    float s = (sentences/words)*100;
+    printf("%f",s);
 }
 
 int count_sentences(string text)
