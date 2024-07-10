@@ -19,7 +19,8 @@ int main(void)
     int sentences = count_sentences(text);
     int words = count_words(text);
     int letters = count_letters(text);
-    float l = 
+    float l = (letters/words)*100;
+    printf("%f",l);
 
 
 
