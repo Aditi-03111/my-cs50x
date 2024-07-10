@@ -20,7 +20,7 @@ int main(void)
     int words = count_words(text);
     int letters = count_letters(text);
     float l = (letters/words)*100;
-    printf("%f",l);
+    
     float s = (sentences/words)*100;
     printf("%f",s);
 }
