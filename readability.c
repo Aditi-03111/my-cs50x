@@ -14,8 +14,6 @@ int main(void)
 {
 
     string text = get_string("Text: ");
-
-
     int sentences = count_sentences(text);
     int words = count_words(text);
     int letters = count_letters(text);
@@ -23,7 +21,12 @@ int main(void)
     float s = (sentences/words)*100;
     float index = (0.0588 * l) - (0.296 * s) - 15.8;
     int ind = round(index);
-    printf("%i","%i","%i","%i""%f","%f",ind,sentences,words,letters,l,s);
+    printf("%i\n",ind);
+    printf("%f",l);
+    printf("%f",s);
+    printf("%i",sentences);
+    printf("%i",words);
+    printf("%i",letters);
 }
 
 int count_sentences(string text)
