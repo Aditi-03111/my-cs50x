@@ -22,11 +22,11 @@ int main(void)
     float index = (0.0588 * l) - (0.296 * s) - 15.8;
     int ind = round(index);
     printf("%i\n",ind);
-    printf("%f",l);
-    printf("%f",s);
-    printf("%i",sentences);
-    printf("%i",words);
-    printf("%i",letters);
+    printf("%f\n",l);
+    printf("%f\n",s);
+    printf("%i\n",sentences);
+    printf("%i\n",words);
+    printf("%i\n",letters);
 }
 
 int count_sentences(string text)
