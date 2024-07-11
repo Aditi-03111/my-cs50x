@@ -22,7 +22,8 @@ int main(void)
     float l = (letters/words)*100;
     float s = (sentences/words)*100;
     float index = (0.0588 * l) - (0.296 * s) - 15.8;
-    printf("%f", round(index));
+    int ind = round(index);
+    printf("%i","%i","%i","%i""%f","%f",ind,sentences,words,letters,l,s);
 }
 
 int count_sentences(string text)
