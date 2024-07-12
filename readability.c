@@ -14,19 +14,19 @@ int main(void)
 {
 
     string text = get_string("Text: ");
-    int sentences = count_sentences(text);
-    int words = count_words(text);
-    int letters = count_letters(text);
-    float l = (letters/words);
-    float s = (sentences/words);
+    float sentences = count_sentences(text);
+    float words = count_words(text);
+    float letters = count_letters(text);
+    float l = (letters/words)*100;
+    float s = (sentences/words)*100;
     float index = (0.0588 * l) - (0.296 * s) - 15.8;
     int ind = round(index);
     printf("%i\n",ind);
-    printf("%.2f\n",l);
-    printf("%.2f\n",s);
-    printf("%i\n",sentences);
-    printf("%i\n",words);
-    printf("%i\n",letters);
+    printf("%f\n",l);
+    printf("%f\n",s);
+    printf("%f\n",sentences);
+    printf("%f\n",words);
+    printf("%f\n",letters);
 }
 
 int count_sentences(string text)
