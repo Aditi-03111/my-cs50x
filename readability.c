@@ -22,8 +22,8 @@ int main(void)
     float index = (0.0588 * l) - (0.296 * s) - 15.8;
     int ind = round(index);
     printf("%i\n",ind);
-    printf("%f\n",l);
-    printf("%f\n",s);
+    printf("%.2f\n",l);
+    printf("%.2f\n",s);
     printf("%i\n",sentences);
     printf("%i\n",words);
     printf("%i\n",letters);
