@@ -17,7 +17,7 @@ int main(void)
     int sentences = count_sentences(text);
     int words = count_words(text);
     int letters = count_letters(text);
-    float l = (letters/words)*100;
+    l = float((letters/words)*100);
     float s = (sentences/words)*100;
     float index = (0.0588 * l) - (0.296 * s) - 15.8;
     int ind = round(index);
