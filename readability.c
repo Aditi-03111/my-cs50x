@@ -63,7 +63,7 @@ int count_letters(string text)
     for (i = 0 ; i < strlen(text); i++)
     {
         c = c + 1;
-        if ( text[i] == ' ' || text[i] == '.' || text[i] == ',')
+        if ( text[i] == ' ' || text[i] == '.' || text[i] == ',' || text[i] == '!')
         {
             c = c - 1;
         }
