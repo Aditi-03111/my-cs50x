@@ -52,7 +52,7 @@ int count_words(string text)
 {
     int b = 1;
     int i;
-    for (i = 0 ; i < strlen(text); i++)
+    for (i = 0; i < strlen(text); i++)
     {
         if (text[i] == ' ')
         {
@@ -68,10 +68,11 @@ int count_letters(string text)
     for (i = 0; i < strlen(text); i++)
     {
         c = c + 1;
-        if (text[i] == ' ' || text[i] == '.' || text[i] == ',' || text[i] == '!' || text[i] == '\'' || text[i] == '?')
+        if (text[i] == ' ' || text[i] == '.' || text[i] == ',' || text[i] == '!' ||
+            text[i] == '\'' || text[i] == '?')
         {
             c = c - 1;
         }
     }
-return c;
+    return c;
 }
