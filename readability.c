@@ -21,13 +21,19 @@ int main(void)
     float s = (sentences/words)*100;
     float index = 0.0588 * l - 0.296 * s - 15.8;
     int ind = round(index);
-    printf("%i\n",ind);
-    printf("%f\n",letters);
-    printf("%f\n",words);
-    printf("%f\n",sentences);
-    printf("%f\n",index);
-    printf("%f\n",l);
-    printf("%f\n",s);
+    if (ind <= 1)
+    {
+        printf("Before Grade 1\n");
+    }
+    else if  (ind >= 16)
+    {
+        printf("Grade 16+\n");
+    }
+    else
+    {
+        printf("Grade %i\n", ind);
+    }
+
 
 }
 
@@ -65,7 +71,7 @@ int count_letters(string text)
     for (i = 0 ; i < strlen(text); i++)
     {
         c = c + 1;
-        if ( text[i] == ' ' || text[i] == '.' || text[i] == ',' || text[i] == '!' || text[i] == '\'')
+        if ( text[i] == ' ' || text[i] == '.' || text[i] == ',' || text[i] == '!' || text[i] == '\'' || text[i] =='?')
         {
             c = c - 1;
         }
