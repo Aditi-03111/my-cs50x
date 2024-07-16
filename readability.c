@@ -23,6 +23,8 @@ int main(void)
     int ind = round(index);
     printf("%i\n",ind);
     printf("%f\n",index);
+    printf("%f\n",l);
+    printf("%f\n",s);
 
 }
 
