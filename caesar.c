@@ -16,5 +16,7 @@ int main(int argc , string argv[])
 }
 int rotate(string plaintext, argv[1])
 {
-    for (i)
+    
+    int i
+    for (i = 0 , i < strlen(plaintext))
 }
