@@ -14,7 +14,7 @@ int main(int argc , string argv[])
     while ( int(argv[1]) > 0 );
 
 }
-int rotate(string plaintext)
+int rotate(string plaintext, argv[1])
 {
-    printf("kk")
+    
 }
