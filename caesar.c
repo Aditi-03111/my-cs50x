@@ -11,6 +11,7 @@ int main(int argc , string argv[])
         string plaintext = get_string("plain text: ");
         string ciphertext = rotate(plaintext);
     }
+    while ( int(argv[1]) > 0 );
 
 }
 int rotate(string plaintext)
