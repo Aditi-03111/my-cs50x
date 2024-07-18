@@ -9,7 +9,7 @@ int main(int argc , string argv[])
     {
         printf("Usage: ./caesar key");
         string plaintext = get_string("plain text: ");
-        
+        string ciphertext = rotate(plaintext);
     }
 
 }
