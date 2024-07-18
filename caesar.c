@@ -5,12 +5,11 @@ int rotate(string plaintext);
 
 int main(int argc , string argv[])
 {
-    int argv[1];
     do
     {
         printf("Usage: ./caesar key");
         string plaintext = get_string("plain text: ");
-        string ciphertext = rotate(plaintext);
+        
     }
 
 }
