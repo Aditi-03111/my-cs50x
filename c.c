@@ -2,5 +2,5 @@
 #include <stdio.h>
 #include <string.h>
 
-string s=get_string("string: ");
-printf((s));
+string text = get_string("string: ");
+printf((text));
