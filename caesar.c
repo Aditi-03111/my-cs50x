@@ -1,6 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <string.h>
+#include <ctype.h>
 int rotate(string plaintext);
 
 int main(int argc , string argv[])
@@ -20,6 +21,6 @@ int rotate(string plaintext, argv[1])
     int i
     for (i = 0 , i < strlen(plaintext))
     {
-        int ci = 
+        int ci =
     }
 }
