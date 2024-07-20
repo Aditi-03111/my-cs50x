@@ -3,4 +3,4 @@
 #include <string.h>
 
 string s=get_string("string: ");
-printf(int(s));
+printf((s));
