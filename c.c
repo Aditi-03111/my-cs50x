@@ -3,4 +3,7 @@
 #include <string.h>
 #include <ctype.h>
 
-int main(int array[])
+int main(int key , string array[] , string rev[] )
+{
+    
+}
