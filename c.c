@@ -3,5 +3,3 @@
 #include <string.h>
 #include <ctype.h>
 
-string text = get_string("string: ");
-printf((text));
