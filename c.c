@@ -5,7 +5,8 @@
 
 int main(int key , string array[] , string rev[] )
 {
-    for (i=key,i<strlen(array),i++)
+    int i;
+    for (i=key; i<strlen(array[]); i++)
     {
         printf(array[i]);
     }
