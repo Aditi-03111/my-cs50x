@@ -3,8 +3,9 @@
 #include <string.h>
 #include <ctype.h>
 
-int main(int key , string array[] , string rev[] )
+int main(void)
 {
+    string
     int i;
     for (i=key; i<strlen(array[]); i++)
     {
