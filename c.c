@@ -11,12 +11,14 @@ int main(void)
     {
         printf("%i", array[i]);
         if (i==(sizeof(array)/sizeof(array[0]))+1)
-    {
-        int j;
-        for (j=0; j<3; j++)
         {
-            printf("%i",array[j]);
+            int j;
+            for (j=0; j<3; j++)
+            {
+                 printf("%i",array[j]);
+            }
+
         }
     }
-    }
 }
+
