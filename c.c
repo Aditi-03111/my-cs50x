@@ -11,7 +11,10 @@ int main(void)
     {
         if (i == sizeof(array))
         {
-            while (i)
+            while (i <= 2)
+            {
+                
+            }
         }
         printf("%i", array[i]);
 
