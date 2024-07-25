@@ -11,7 +11,7 @@ int main(void)
     {
         if (i == sizeof(array))
         {
-            
+            while (i)
         }
         printf("%i", array[i]);
 
