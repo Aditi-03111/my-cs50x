@@ -1,9 +1,12 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int main rev(void)
+int main(void)
 {
     int k = 2;
+}
+int rev(int k)
+{
     int i;
     int array[]={1,2,3,4,5,6,7};
     int p = (sizeof(array)/sizeof(array[0]));
@@ -26,4 +29,5 @@ int main rev(void)
         }
     }
 }
+
 
