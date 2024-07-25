@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 int rev();
-int rev(void)
+int rev()
 {
     int i;
     int array[]={1,2,3,4,5,6,7};
