@@ -5,7 +5,7 @@
 
 int main(void)
 {
-    int rev[]={}
+    int rev[]={};
     int i;
     int array[]={1,2,3,4,5,6,7};
     for (i=2; i<(sizeof(array)/sizeof(array[0])); i++)
@@ -17,7 +17,7 @@ int main(void)
             {
 
                  printf("%i",array[j]);
-                 
+
             }
         }
         else
