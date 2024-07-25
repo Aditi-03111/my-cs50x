@@ -1,8 +1,8 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int rev();
-int rev()
+i rev();
+void rev()
 {
     int k = 2;
     int i;
@@ -26,6 +26,5 @@ int rev()
             printf("%i", array[i]);
         }
     }
-    return 0;
 }
 
