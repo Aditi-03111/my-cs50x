@@ -10,12 +10,13 @@ int main(void)
     for (i=2; i<(sizeof(array)/sizeof(array[0])+1); i++)
     {
         printf("%i", array[i]);
-        if (i==sizeof(array))
+        if (i==(sizeof(array)/sizeof(array[0]))+1)
+    {
+        int j;
+        for (j=0; j<3; j++)
         {
-            for (i=0 ; i<3 ; i++)
-            {
-                printf("%i", array[i]);
-            }
+            printf("%i",array[j]);
         }
+    }
     }
 }
