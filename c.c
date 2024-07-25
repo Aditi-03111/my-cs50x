@@ -1,11 +1,11 @@
 #include <cs50.h>
 #include <stdio.h>
-int rev();
-int rev()
+int k = 2;
+int rev(int k);
+int rev(int u)
 {
     int i;
     int array[]={1,2,3,4,5,6,7};
-    int k =2;
     int p = (sizeof(array)/sizeof(array[0]));
     for (i=k; i<p ; i++)
     {
