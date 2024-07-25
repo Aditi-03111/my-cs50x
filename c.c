@@ -7,8 +7,10 @@ int main(void)
 {
     int i;
     int array[]={1,2,3,4,5,6,7};
-    for (i=2; i<len(array[]); i++)
+    for (i=2; i<sizeof(array); i++)
     {
-        printf(array[i]);
+        if i
+        printf("%i", array[i]);
+
     }
 }
