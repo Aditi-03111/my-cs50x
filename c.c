@@ -18,10 +18,6 @@ int main(void)
             }
 
         }
-        else
-        {
-            printf("%i", array[i]);
-        }
 
     }
 }
