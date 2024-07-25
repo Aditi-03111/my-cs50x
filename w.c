@@ -2,4 +2,4 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
-printf("hojj kk");
+printf("hojj kk\n");
