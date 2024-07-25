@@ -1,6 +1,6 @@
 #include <cs50.h>
 #include <stdio.h>
-
+int rev(int k);
 int main(void)
 {
     int k = 2;
