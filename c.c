@@ -17,14 +17,17 @@ int main(void)
             {
 
                  printf("%i",array[j]);
+                 rev[j]=array[j];
 
             }
         }
         else
         {
             printf("%i", array[i]);
+            rev[i-2]=array[i];
         }
 
     }
+    printf(array[]);
 }
 
