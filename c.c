@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-i rev();
+void rev();
 void rev()
 {
     int k = 2;
