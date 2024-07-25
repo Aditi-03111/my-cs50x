@@ -5,9 +5,9 @@
 
 int main(void)
 {
-    string
     int i;
-    for (i=key; i<strlen(array[]); i++)
+    int array[]={1,2,3,4,5,6,7};
+    for (i=2; i<len(array[]); i++)
     {
         printf(array[i]);
     }
