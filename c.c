@@ -1,9 +1,10 @@
 #include <cs50.h>
 #include <stdio.h>
-int k = 2;
-int rev(int k);
-int rev(int u)
+
+int rev();
+int rev()
 {
+    int k = 2;
     int i;
     int array[]={1,2,3,4,5,6,7};
     int p = (sizeof(array)/sizeof(array[0]));
@@ -25,5 +26,6 @@ int rev(int u)
             printf("%i", array[i]);
         }
     }
+    return 0;
 }
 
