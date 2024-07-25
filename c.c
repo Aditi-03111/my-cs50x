@@ -12,7 +12,10 @@ int main(void)
         printf("%i", array[i]);
         if (i==sizeof(array))
         {
-            
+            for (i=0 ; i<3 ; i++)
+            {
+                printf("%i", array[i]);
+            }
         }
     }
 }
