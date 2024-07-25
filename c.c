@@ -5,12 +5,15 @@ int main(void)
 {
     int i;
     int array[]={1,2,3,4,5,6,7};
-    for (i=2; i<(sizeof(array)/sizeof(array[0])); i++)
+    int k =2;
+    int p = (sizeof(array)/sizeof(array[0]));
+    for (i=k; i<p ; i++)
     {
-        if (i==(sizeof(array)/sizeof(array[0]))-1)
+        if (i==p-1)
         {
+            printf("%i", array[i]);
             int j;
-            for (j=0; j<2; j++)
+            for (j=0; j<k; j++)
             {
 
                  printf("%i",array[j]);
