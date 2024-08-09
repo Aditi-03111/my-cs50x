@@ -9,6 +9,9 @@ int main(void)
     int i;
     for (i=0 ; i<l ; i++)
     {
-        if array[i]%2==0
+        if (array[i]%2==0)
+        {
+            printf("%i",array[i]);
+        }
     }
 }
