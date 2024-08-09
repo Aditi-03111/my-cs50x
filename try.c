@@ -9,6 +9,6 @@ int main(void)
     int i;
     for (i=0 ; i<l ; i++)
     {
-        if 
+        if array[i]%2==0
     }
 }
