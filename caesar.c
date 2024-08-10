@@ -9,7 +9,7 @@ int main(int argc, string argv[])
 
 
 // check no. or arguments given make sure there is only 1
-    if (argc != 2 && isdigit(*argv[1]))
+    if (argc != 2)
     {
         printf("Usage: ./caesar key\n");
 
