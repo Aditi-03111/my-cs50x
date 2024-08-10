@@ -1,51 +1,46 @@
+#include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
 #include <cs50.h>
-#include <stdio.h>
-#include <stdlib.h>
 
 int main(int argc, string argv[])
 {
 
+
+// check no. or arguments given make sure there is only 1
     if (argc != 2)
-// check there is only 1 arguments and it is a number else returns instructions
-    if (argc == 2 && isdigit(*argv[1]))
-
     {
+        printf("Usage: ./caesar k\n");
 
-        int k = atoi(argv[1]); // get the ceasar KEY value convert into integar
+        return 1;
+    }
 
-        string s = get_string("plaintext: "); // get text
-        printf("ciphertext: "); // print out cipher
+    int k = atoi(argv[1]); // get the ceasar KEY value convert into integar
+
+    string s = get_string("plaintext: "); // get text
+    printf("ciphertext: "); // print out cipher
 
 // iterate through plain text letter by letter
-        for (int i = 0, n = strlen(s) ; i < n; i++)
-        {
-            // checking if it is lowercase 97 = a to 112 = z and if it + 13 characters along.
-            if (s[i] >= 'a' && s[i] <= 'z')
-            {
-                printf("%c", (((s[i] - 'a') + k) % 26) + 'a'); // print out lowercase with key
-            } // if it it between uppercase A and C
-            else if (s[i] >= 'A' && s[i] <= 'Z')
-            {
-                printf("%c", (((s[i] - 'A') + k) % 26) + 'A'); // print out uppercase with key
-            }
-
-            else
-
-            {
-                printf("%c", s[i]);
-            }
-        }
-            printf("\n");
-            return 0;
-    }
-
-    else
+    for (int i = 0, n = strlen(s) ; i < n; i++)
     {
-        printf("Usage: ./caesar key\n");
-        return 1;
+        // checking if it is lowercase 97 = a to 112 = z and if it + 13 characters along.
+        if (s[i] >= 'a' && s[i] <= 'z')
+        {
+            printf("%c", (((s[i] - 'a') + k) % 26) + 'a'); // print out uppercase with key
+        } // if it it between uppercase A and C
+        else if (s[i] >= 'A' && s[i] <= 'Z')
+        {
+            printf("%c", (((s[i] - 'A') + k) % 26) + 'A'); // print out uppercase with key
+        }
 
+        else
+
+        {
+            printf("%c", s[i]);
+        }
     }
 
+    printf("\n");
+    return 0;
 }
