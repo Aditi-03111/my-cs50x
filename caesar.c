@@ -11,9 +11,17 @@ int main(int argc, string argv[])
 // check no. or arguments given make sure there is only 1
     if (argc != 2 && isdigit(*argv[1]))
     {
-        printf("Usage: ./caesar k\n");
+        printf("Usage: ./caesar key\n");
 
         return 1;
+    }
+    for (int i = 0; i < strlen(argv[1]) ; i++ )
+    {
+        if (isdigit(argv[1][i]))
+        {
+            printf("Usage: ./caesar key\n");
+            return 1;
+        }
     }
 
     int k = atoi(argv[1]); // get the ceasar KEY value convert into integar
