@@ -7,7 +7,7 @@
 int main(int argc, string argv[])
 {
 
-
+    if (argc != 2)
 // check there is only 1 arguments and it is a number else returns instructions
     if (argc == 2 && isdigit(*argv[1]))
 
