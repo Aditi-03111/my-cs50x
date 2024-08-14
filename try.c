@@ -5,7 +5,7 @@
 
 string s = get_string("enter");
 string p = get_string("enter");
-if (p=s)
+if (p==s)
 {
     printf("equal");
 }
