@@ -18,6 +18,10 @@ int rev(int array[],int l)
         {
             return(array[i]);
         }
+        else
+        {
+            return 1;
+        }
     }
 }
 
