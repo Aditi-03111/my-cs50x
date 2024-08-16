@@ -14,7 +14,10 @@ int rev(int array[],int l)
     int k =2;
     for (int i = 0; i<l; i++)
     {
-        if
+        if (i>k)
+        {
+            return(array[i]);
+        }
     }
 }
 
