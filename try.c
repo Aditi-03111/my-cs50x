@@ -6,7 +6,7 @@ int rev(int array[]);
 int main(void)
 {
     int array[] = {1,2,3,4,5,6};
-    rev(array[]);
+    rev(array);
 }
 void rev(int array[])
 {
