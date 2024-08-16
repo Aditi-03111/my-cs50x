@@ -15,8 +15,7 @@ int rev()
 
     for (int i=k; i<l; i++)
     {
-        return array[i];
+        printf();
     }
-    
 }
 
