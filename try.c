@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
-int rev(int array[]);
+void rev(int array[]);
 int main(void)
 {
     int array[] = {1,2,3,4,5,6};
