@@ -15,7 +15,7 @@ void rev(int array[])
     for (i = 0; i<l; i++)
     if (i >= k)
     {
-        printf("%i")
+        printf("%i" array{i})
     }
 }
 
