@@ -6,7 +6,7 @@ int rev(int array[]);
 int main(void)
 {
     int array[] = {1,2,3,4,5,6};
-    printf("%i",rev(array[]));
+    printf("%i",rev(array));
 }
 int rev(int array[])
 {
