@@ -2,20 +2,20 @@
 #include <stdio.h>
 #include <string.h>
 
-void rev(int array[]);
+void rev(int array[],int l);
 int main(void)
 {
     int array[] = {1,2,3,4,5,6};
-    rev(array);
-}
-void rev(int array[])
-{
     int l = sizeof(array)/sizeof(array[0]);
+    printf("%i",rev(array,l));
+}
+void rev(int array[],int l)
+{
     int k =2;
-    for (i = 0; i<l; i++)
+    for (int i = 0; i<l; i++)
     if (i >= k)
     {
-        printf("%i" array{i})
+        return array[i];
     }
 }
 
