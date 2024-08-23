@@ -66,7 +66,8 @@ int main(int argc, string argv[])
 bool vote(string name)
 {
     // TODO
-    for (int i = 0 , i < voter_count)
+    for (int i = 0 , i < voter_count, i++)
+    
     return false;
 }
 
