@@ -68,7 +68,10 @@ bool vote(string name)
     // TODO
     for (int i = 0 , i < voter_count, i++)
     {
-        
+        if (strcmp(argv[i],name) == 0)
+        {
+            
+        }
     }
 
     return false;
