@@ -64,8 +64,25 @@ int main(int argc, char *argv[])
         buffer *= factor;
         fwrite(&buffer, sizeof(buffer), 1, output);
     }
+// TODO: Copy THE FIRST 44 BYTES FROM from header input file to header output file
+    uint8_t header[HEADER_SIZE];
 
-    
+    fread(&header, sizeof(header), 1, input);
+
+    fwrite(&header, sizeof(header), 1, output);
+
+    // TODO: Read samples from input file and write updated data to output file
+
+    int16_t buffer;
+
+    while (fread(&buffer, sizeof(buffer), 1, input))
+    {
+        buffer *= factor;
+        fwrite(&buffer, sizeof(buffer), 1, output);
+    }
+
+    // Close files
+
 
 
     fclose(input);
