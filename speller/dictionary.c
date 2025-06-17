@@ -1,5 +1,5 @@
   // Implements a dictionary's functionality
-
+#include <cs50.h>
 #include <stdbool.h>
 #include <ctype.h>
 #include <stdlib.h>
@@ -13,8 +13,7 @@ typedef struct node
 {
     char word[LENGTH + 1];
     struct node *next;
-}
-node;
+}node;
 
 // Number of buckets in hash table
 const unsigned int TABLE_SIZE = 50000;
@@ -135,3 +134,4 @@ bool unload(void)
     }
     return true;
 }
+
