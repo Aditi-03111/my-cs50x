@@ -1,17 +1,12 @@
 
-
-f=False
-
-while f:
-    n=int(input("Height: "))
-    if (n<0 or n>8) or (n is not int):
-        f=False
-    else:
-        f=True
-
-
-for i in range(1,n+1):
-    print(' '*(n-(i))+'#'*(i))
+while True:
+    n=(input("Height: "))
+    if n.isdigit():
+        if (int(n)<=0 or int(n)>8):
+            continue
+        for i in range(1,int(n)+1):
+            print(' '*(int(n)-(i))+'#'*(i))
+        break
 
 
 
