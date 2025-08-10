@@ -8,18 +8,18 @@ while True:
 
         if n>=0.25:
             k=k+(n//0.25)
-            n=n-(0.25*k)
+            n=n-(0.25)
             r=r+1
         if n>=0.10 and n<0.25:
             c=c+(n//0.10)
-            n=n-(0.10*c)
+            n=n-(0.10)
             r=r+1
         if n>=0.05 and n<0.10:
             b=b+(n//0.05)
-            n=n-(0.05*b)
+            n=n-(0.05)
         if n>=0.01 and n<0.05:
             a=a+(n//0.01)
-            n=n-(0.01*a)
+            n=n-(0.01)
             r=r+1
     print(r)
     break
