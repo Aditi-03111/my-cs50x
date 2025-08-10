@@ -1,33 +1,29 @@
+
 while True:
-    n=float(input("Change: "))
-    if n<=0:
-        continue
+    n=(input("Change: "))
+    if n.isdigit():
+        if float(n)<=0:
+            continue
 
+        r=0
+        k=float(n)*100
+        while k>0:
 
-    a=n*100
-    r=0
-    while a>0:
+            if k>=25:
 
-        if n>=25:
+                k=k-(25)
+                r=r+1
+            if k>=10 and k<25:
 
-            n=n-(25)
-            r=r+1
-        if n>=10 and n<25:
+                k=k-(10)
+                r=r+1
+            if k>=5 and k<10:
 
-            n=n-(10)
-            r=r+1
-        if n>=5 and n<10:
+                k=n-(5)
+                r=r+1
+            if k>=1 and k<5:
 
-            n=n-(5)
-        if n>=1 and n<5:
-
-            n=n-(1)
-            r=r+1
-    print(r)
-    break
-
-
-
-
-
-
+                k=k-(1)
+                r=r+1
+        print(r)
+        break
