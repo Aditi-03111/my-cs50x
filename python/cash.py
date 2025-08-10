@@ -2,7 +2,7 @@
 while True:
     n=(input("Change: "))
     if n.isdigit():
-        if float(n)<=0:
+        if float(n)<=0.0:
             continue
 
         r=0
@@ -19,7 +19,7 @@ while True:
                 r=r+1
             if k>=5 and k<10:
 
-                k=n-(5)
+                k=k-(5)
                 r=r+1
             if k>=1 and k<5:
 
