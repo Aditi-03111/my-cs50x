@@ -6,7 +6,7 @@ while True:
             continue
 
         r=0
-        k=float(n)*100
+        k=int(float(n)*100)
         while k>0:
 
             if k>=25:
