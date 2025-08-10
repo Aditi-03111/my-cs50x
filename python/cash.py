@@ -2,9 +2,10 @@ while True:
     n=float(input("Change: "))
     if n<=0:
         continue
-    k=0
+    
+    a,b,c,k=0,0,0,0
     while n>0.00:
-        a,b,c,k=0,0,0,0`
+
         if n>=0.25:
             k=k+(n//0.25)
             n=n-((0.25)*k)
