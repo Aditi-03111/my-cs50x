@@ -3,13 +3,11 @@ while True:
     if n<=0:
         continue
 
-    a,b,c,k=0,0,0,0
+    a,b,c,k,r=0,0,0,0,0
     while n>0.00:
 
         if n>=0.25:
-            k=k+(n//0.25)
-            
-            n=n-()
+            n=n-0.25
         if n>=0.10 and n<0.25:
             c=c+(n//0.10)
             n=n-(0.10*c)
