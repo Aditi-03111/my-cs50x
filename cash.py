@@ -1,3 +1,0 @@
-
-n=float(input("Change: "))
-
