@@ -1,0 +1,1 @@
+    I would propose to calculate the audio aura by calculating the number of times a user listens to the songs repeated.
